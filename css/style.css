@@ -266,6 +266,92 @@ body {
     color: #fff;
 }
 
+.site-footer {
+    background: #fff;
+    border-top: 1px solid #d8d8d8;
+    padding: 54px 0 30px;
+}
+
+.footer-main {
+    gap: 32px;
+    padding-bottom: 42px;
+}
+
+.footer-logo {
+    color: #111;
+    font-size: 1.35rem;
+    letter-spacing: 0.16em;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.footer-logo:hover,
+.footer-logo:focus {
+    color: #777;
+}
+
+.footer-nav {
+    gap: 28px;
+}
+
+.footer-nav a,
+.footer-legal a,
+.footer-copyright {
+    color: #555;
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+    text-decoration: none;
+}
+
+.footer-nav a {
+    color: #111;
+}
+
+.footer-nav a:hover,
+.footer-nav a:focus,
+.footer-legal a:hover,
+.footer-legal a:focus {
+    color: #777;
+}
+
+.footer-social {
+    gap: 18px;
+}
+
+.footer-social a {
+    color: #111;
+    display: inline-flex;
+}
+
+.footer-social svg {
+    fill: none;
+    height: 17px;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    width: 17px;
+}
+
+.footer-social a:nth-child(2) svg,
+.footer-social a:nth-child(3) svg {
+    fill: currentColor;
+    stroke: none;
+}
+
+.footer-bottom {
+    border-top: 1px solid #eee;
+    gap: 20px;
+    padding-top: 24px;
+}
+
+.footer-copyright,
+.footer-legal a {
+    letter-spacing: 0.08em;
+}
+
+.footer-legal {
+    gap: 24px;
+}
+
 @media (max-width: 991.98px) {
     .minim-navbar {
         min-height: 96px;
@@ -313,5 +399,22 @@ body {
 
     .more-articles {
         padding-bottom: 88px;
+    }
+
+    .site-footer {
+        padding-top: 44px;
+    }
+
+    .footer-main {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer-nav {
+        gap: 14px 22px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
     }
 }
