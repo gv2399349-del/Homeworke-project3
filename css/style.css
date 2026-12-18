@@ -48,6 +48,32 @@ body {
     box-shadow: none;
 }
 
+.minim-hero {
+    padding: 32px 3.25rem 64px;
+}
+
+.hero-image {
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #eee;
+}
+
+.hero-image img {
+    display: block;
+}
+
+.hero-caption {
+    position: absolute;
+    left: 32px;
+    bottom: 32px;
+    background: rgba(255, 255, 255, 0.88);
+    color: #111;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    padding: 14px 18px;
+}
+
 @media (max-width: 991.98px) {
     .minim-navbar {
         min-height: 96px;
@@ -61,5 +87,17 @@ body {
 
     .minim-menu .nav-link {
         padding: 0.75rem 0;
+    }
+
+    .minim-hero {
+        padding: 24px 1.25rem 48px;
+    }
+
+    .hero-caption {
+        left: 20px;
+        bottom: 20px;
+        font-size: 0.68rem;
+        letter-spacing: 0.18em;
+        padding: 12px 14px;
     }
 }
