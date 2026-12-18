@@ -1,6 +1,17 @@
 body {
     font-family: "Montserrat", Arial, sans-serif;
     background: #fff;
+    overflow-x: hidden;
+}
+
+img,
+svg {
+    max-width: 100%;
+}
+
+section[id],
+body[id] {
+    scroll-margin-top: 24px;
 }
 
 .minim-navbar {
@@ -352,6 +363,12 @@ body {
     gap: 24px;
 }
 
+@media (min-width: 992px) {
+    .article-image {
+        height: 360px;
+    }
+}
+
 @media (max-width: 991.98px) {
     .minim-navbar {
         min-height: 96px;
@@ -416,5 +433,179 @@ body {
 
     .footer-bottom {
         flex-direction: column;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .minim-navbar {
+        min-height: 88px;
+        padding: 20px 0;
+    }
+
+    .minim-navbar .container-fluid {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .minim-logo {
+        font-size: 1.35rem;
+    }
+
+    .minim-toggler {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    .minim-menu .nav-link {
+        font-size: 0.72rem;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+
+    .minim-hero {
+        padding: 16px 20px 40px;
+    }
+
+    .hero-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .hero-caption {
+        left: 14px;
+        bottom: 14px;
+        max-width: calc(100% - 28px);
+    }
+
+    .introduction {
+        padding: 64px 20px 72px;
+    }
+
+    .introduction-title {
+        font-size: 2.25rem;
+    }
+
+    .introduction-text {
+        font-size: 0.8rem;
+    }
+
+    .articles,
+    .more-articles {
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 72px;
+    }
+
+    .article-image {
+        height: 260px;
+        margin-bottom: 20px;
+    }
+
+    .article-title {
+        font-size: 1.65rem;
+    }
+
+    .newsletter {
+        margin: 48px -20px 64px;
+        padding: 56px 20px;
+    }
+
+    .newsletter-title {
+        font-size: 2.15rem;
+    }
+
+    .load-more-button {
+        min-height: 48px;
+        min-width: 150px;
+    }
+
+    .footer-main {
+        gap: 28px;
+    }
+
+    .footer-nav {
+        width: 100%;
+    }
+
+    .footer-nav a,
+    .footer-legal a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    .footer-social a {
+        min-height: 44px;
+        min-width: 44px;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    .hero-caption {
+        font-size: 0.62rem;
+        letter-spacing: 0.14em;
+        padding: 10px 12px;
+    }
+
+    .introduction-title {
+        font-size: 1.95rem;
+    }
+
+    .article-image {
+        height: 230px;
+    }
+
+    .article-title {
+        font-size: 1.5rem;
+    }
+
+    .newsletter-form .input-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .newsletter-input,
+    .newsletter-button {
+        border-radius: 0;
+        width: 100%;
+    }
+
+    .newsletter-input {
+        min-height: 52px;
+    }
+
+    .newsletter-button {
+        min-height: 52px;
+    }
+
+    .footer-main,
+    .footer-bottom {
+        text-align: left;
+    }
+
+    .footer-nav {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .footer-legal {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .footer-copyright {
+        line-height: 1.8;
+    }
+}
+
+@supports not (overflow: clip) {
+    body {
+        overflow-x: hidden;
     }
 }
