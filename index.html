@@ -112,6 +112,54 @@
         </div>
     </section>
 
+    <section class="more-articles container">
+        <div class="row g-4 g-lg-5">
+            <div class="col-12 col-md-6">
+                <article class="article-card">
+                    <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                        class="article-image w-100" alt="Runner training outdoors">
+                    <p class="article-category">MUSIC / FITNESS</p>
+                    <h2 class="article-title">Top 10 songs for running.</h2>
+                    <p class="article-description">A motivating mix of steady rhythms and uplifting tracks can turn every run into a more focused, energizing journey.</p>
+                </article>
+            </div>
+            <div class="col-12 col-md-6">
+                <article class="article-card">
+                    <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                        class="article-image w-100" alt="Snowy landscape on a cold winter day">
+                    <p class="article-category">LIFESTYLE / TRAVEL</p>
+                    <h2 class="article-title">Cold winter days.</h2>
+                    <p class="article-description">Short days and crisp air invite slower routines, warm interiors, quiet walks, and a chance to notice winter's understated beauty.</p>
+                </article>
+            </div>
+        </div>
+
+        <div id="extra-articles" class="row g-4 g-lg-5 d-none">
+            <div class="col-12 col-md-6">
+                <article class="article-card">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                        class="article-image w-100" alt="Sunlight entering a peaceful forest">
+                    <p class="article-category">NATURE / TRAVEL</p>
+                    <h2 class="article-title">A quiet morning in the forest.</h2>
+                    <p class="article-description">Beyond the city, a shaded trail and the soft sounds of the woods offer an easy reset for a busy week.</p>
+                </article>
+            </div>
+            <div class="col-12 col-md-6">
+                <article class="article-card">
+                    <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                        class="article-image w-100" alt="A quiet road through a natural landscape">
+                    <p class="article-category">ROAD TRIP / TRAVEL</p>
+                    <h2 class="article-title">The road less traveled.</h2>
+                    <p class="article-description">Taking the scenic route makes space for spontaneous stops, open landscapes, and the simple pleasure of discovery.</p>
+                </article>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <button id="load-more" type="button" class="btn load-more-button">LOAD MORE</button>
+        </div>
+    </section>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script>
         const newsletterForm = document.getElementById("newsletter-form");
@@ -145,6 +193,14 @@
             newsletterEmail.classList.add("is-valid");
             newsletterMessage.classList.add("newsletter-success");
             newsletterMessage.textContent = "Thank you! Your email was successfully submitted.";
+        });
+
+        const loadMoreButton = document.getElementById("load-more");
+        const extraArticles = document.getElementById("extra-articles");
+
+        loadMoreButton.addEventListener("click", function () {
+            extraArticles.classList.remove("d-none");
+            loadMoreButton.classList.add("d-none");
         });
     </script>
 </body>

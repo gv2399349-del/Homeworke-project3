@@ -240,6 +240,32 @@ body {
     color: #35633d;
 }
 
+.more-articles {
+    max-width: 1140px;
+    padding-bottom: 112px;
+}
+
+.more-articles #extra-articles {
+    margin-top: 48px;
+}
+
+.load-more-button {
+    border: 1px solid #111;
+    border-radius: 0;
+    color: #111;
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    margin-top: 32px;
+    padding: 14px 28px;
+}
+
+.load-more-button:hover,
+.load-more-button:focus {
+    background: #111;
+    border-color: #111;
+    color: #fff;
+}
+
 @media (max-width: 991.98px) {
     .minim-navbar {
         min-height: 96px;
@@ -283,5 +309,9 @@ body {
     .newsletter {
         margin: 48px 0 64px;
         padding: 56px 20px;
+    }
+
+    .more-articles {
+        padding-bottom: 88px;
     }
 }
