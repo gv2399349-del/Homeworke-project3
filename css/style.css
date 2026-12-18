@@ -124,6 +124,46 @@ body {
     border-bottom-color: #777;
 }
 
+.articles {
+    max-width: 1140px;
+    padding-bottom: 112px;
+}
+
+.article-card {
+    margin-bottom: 24px;
+}
+
+.article-image {
+    height: 360px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 24px;
+}
+
+.article-category {
+    color: #777;
+    font-size: 0.62rem;
+    letter-spacing: 0.22em;
+    margin-bottom: 12px;
+}
+
+.article-title {
+    color: #111;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.55rem, 3vw, 2.15rem);
+    font-weight: 400;
+    line-height: 1.18;
+    margin-bottom: 16px;
+}
+
+.article-description {
+    color: #555;
+    font-size: 0.78rem;
+    font-weight: 300;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
 @media (max-width: 991.98px) {
     .minim-navbar {
         min-height: 96px;
@@ -153,6 +193,14 @@ body {
 
     .introduction {
         padding-top: 72px;
+        padding-bottom: 88px;
+    }
+
+    .article-image {
+        height: 300px;
+    }
+
+    .articles {
         padding-bottom: 88px;
     }
 }
