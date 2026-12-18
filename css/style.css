@@ -1,0 +1,65 @@
+body {
+    font-family: "Montserrat", Arial, sans-serif;
+    background: #fff;
+}
+
+.minim-navbar {
+    min-height: 120px;
+    padding: 38px 0;
+}
+
+.minim-logo {
+    color: #111;
+    font-size: 1.65rem;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    line-height: 1;
+}
+
+.minim-logo:hover,
+.minim-logo:focus {
+    color: #111;
+}
+
+.minim-menu {
+    gap: 3.25rem;
+}
+
+.minim-menu .nav-link {
+    color: #111;
+    font-size: 0.78rem;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    padding: 0.5rem 0;
+}
+
+.minim-menu .nav-link:hover,
+.minim-menu .nav-link:focus {
+    color: #777;
+}
+
+.minim-toggler {
+    border: 0;
+    border-radius: 0;
+    padding: 0.25rem;
+}
+
+.minim-toggler:focus {
+    box-shadow: none;
+}
+
+@media (max-width: 991.98px) {
+    .minim-navbar {
+        min-height: 96px;
+        padding: 28px 0;
+    }
+
+    .minim-menu {
+        gap: 0;
+        padding: 1.5rem 0 0.5rem;
+    }
+
+    .minim-menu .nav-link {
+        padding: 0.75rem 0;
+    }
+}
