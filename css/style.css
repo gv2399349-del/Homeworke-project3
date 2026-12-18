@@ -74,6 +74,56 @@ body {
     padding: 14px 18px;
 }
 
+.introduction {
+    padding-top: 96px;
+    padding-bottom: 112px;
+}
+
+.introduction-content {
+    max-width: 720px;
+}
+
+.introduction-label {
+    color: #777;
+    font-size: 0.65rem;
+    letter-spacing: 0.24em;
+}
+
+.introduction-title {
+    color: #111;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    font-weight: 400;
+    line-height: 1.12;
+    margin-bottom: 30px;
+}
+
+.introduction-text {
+    color: #333;
+    font-size: 0.78rem;
+    font-weight: 300;
+    line-height: 1.9;
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.introduction-link {
+    color: #111;
+    display: inline-block;
+    font-size: 0.68rem;
+    letter-spacing: 0.22em;
+    text-decoration: none;
+    border-bottom: 1px solid #111;
+    padding-bottom: 5px;
+}
+
+.introduction-link:hover,
+.introduction-link:focus {
+    color: #777;
+    border-bottom-color: #777;
+}
+
 @media (max-width: 991.98px) {
     .minim-navbar {
         min-height: 96px;
@@ -99,5 +149,10 @@ body {
         font-size: 0.68rem;
         letter-spacing: 0.18em;
         padding: 12px 14px;
+    }
+
+    .introduction {
+        padding-top: 72px;
+        padding-bottom: 88px;
     }
 }
