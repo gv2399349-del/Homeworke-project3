@@ -72,6 +72,25 @@
                     <p class="article-description">From the first unhurried sip to a familiar neighborhood cafe, coffee has a quiet way of turning everyday rituals into small pleasures.</p>
                 </article>
             </div>
+        </div>
+
+        <section class="newsletter" aria-labelledby="newsletter-title">
+            <div class="newsletter-content mx-auto text-center">
+                <h2 id="newsletter-title" class="newsletter-title">Sign up for our newsletter!</h2>
+                <p class="newsletter-text">Receive fresh stories, thoughtful travel ideas, and a little inspiration for your next escape.</p>
+                <form id="newsletter-form" class="newsletter-form mx-auto" novalidate>
+                    <div class="input-group">
+                        <label class="visually-hidden" for="newsletter-email">Email address</label>
+                        <input id="newsletter-email" name="email" type="email" class="form-control newsletter-input"
+                            placeholder="Enter your email" aria-describedby="newsletter-message">
+                        <button type="submit" class="btn newsletter-button">Subscribe</button>
+                    </div>
+                    <p id="newsletter-message" class="newsletter-message mt-3 mb-0" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <div class="row g-4 g-lg-5">
             <div class="col-12 col-md-6">
                 <article class="article-card">
                     <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
@@ -94,5 +113,39 @@
     </section>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const newsletterForm = document.getElementById("newsletter-form");
+        const newsletterEmail = document.getElementById("newsletter-email");
+        const newsletterMessage = document.getElementById("newsletter-message");
+
+        newsletterForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            const email = newsletterEmail.value.trim();
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            newsletterEmail.classList.remove("is-invalid", "is-valid");
+            newsletterMessage.className = "newsletter-message mt-3 mb-0";
+
+            if (email === "") {
+                newsletterEmail.classList.add("is-invalid");
+                newsletterMessage.classList.add("newsletter-error");
+                newsletterMessage.textContent = "Please enter your email address.";
+                newsletterEmail.focus();
+                return;
+            }
+
+            if (!emailPattern.test(email)) {
+                newsletterEmail.classList.add("is-invalid");
+                newsletterMessage.classList.add("newsletter-error");
+                newsletterMessage.textContent = "Please enter a valid email address.";
+                newsletterEmail.focus();
+                return;
+            }
+
+            newsletterEmail.classList.add("is-valid");
+            newsletterMessage.classList.add("newsletter-success");
+            newsletterMessage.textContent = "Thank you! Your email was successfully submitted.";
+        });
+    </script>
 </body>
 </html>

@@ -164,6 +164,82 @@ body {
     margin-bottom: 0;
 }
 
+.newsletter {
+    background: #f2f2f0;
+    margin: 64px 0 80px;
+    padding: 76px 28px;
+}
+
+.newsletter-content {
+    max-width: 700px;
+}
+
+.newsletter-title {
+    color: #111;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.newsletter-text {
+    color: #555;
+    font-size: 0.78rem;
+    font-weight: 300;
+    line-height: 1.8;
+    margin: 0 auto 28px;
+    max-width: 560px;
+}
+
+.newsletter-form {
+    max-width: 540px;
+}
+
+.newsletter-input {
+    border-color: #aaa;
+    border-radius: 0;
+    color: #111;
+    font-size: 0.78rem;
+    min-height: 48px;
+}
+
+.newsletter-input:focus {
+    border-color: #111;
+    box-shadow: none;
+}
+
+.newsletter-button {
+    background: #111;
+    border: 1px solid #111;
+    border-radius: 0;
+    color: #fff;
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    padding: 0 24px;
+    text-transform: uppercase;
+}
+
+.newsletter-button:hover,
+.newsletter-button:focus {
+    background: #333;
+    border-color: #333;
+    color: #fff;
+}
+
+.newsletter-message {
+    font-size: 0.72rem;
+    min-height: 1.2em;
+}
+
+.newsletter-error {
+    color: #9a2d2d;
+}
+
+.newsletter-success {
+    color: #35633d;
+}
+
 @media (max-width: 991.98px) {
     .minim-navbar {
         min-height: 96px;
@@ -202,5 +278,10 @@ body {
 
     .articles {
         padding-bottom: 88px;
+    }
+
+    .newsletter {
+        margin: 48px 0 64px;
+        padding: 56px 20px;
     }
 }
